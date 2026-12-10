@@ -1,0 +1,4 @@
+ELLINIKA VIMA VIMA — Aplicación 0.2
+Descomprime todos los archivos en una misma carpeta. Abre index.html para probar los accesos locales. No abras directamente desde el ZIP.
+Para probar instalación y caché PWA en ordenador: abre una terminal en esta carpeta y ejecuta python -m http.server 8000; visita http://localhost:8000. En Android se necesita alojamiento HTTPS para instalar y activar el service worker. GitHub Pages gratuito requiere repositorio público; no se ha publicado nada.
+El entrenador conserva su código y almacenamiento local; exporta tu progreso desde la versión anterior e impórtalo en el nuevo origen si es necesario. El PDF se abre con el visor disponible en el dispositivo. Para actualizar recursos, cambia la versión del CACHE en sw.js. Diccionario reservado para futura ampliación.
